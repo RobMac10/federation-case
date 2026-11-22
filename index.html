@@ -7,6 +7,8 @@
 <meta name="description" content="Federation, 1901. Who had a say in making the nation, and who was left out?">
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/image-fit.css">
+  <link rel="stylesheet" href="assets/place-time.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the case</a>
@@ -70,9 +72,25 @@
     </div>
     <p class="eyebrow">Read</p>
     <h2>He never saw it happen.</h2>
-    <article class="witness" id="handover-parkes">
+    
+
+    <section class="place-time" data-place-time="federation" aria-label="Place and time">
+      <h3>Place and time</h3>
+      <p class="pt-lead"></p>
+      <div class="pt-mapcard"></div>
+      <p class="pt-maplbl" aria-live="polite"></p>
+      <div class="pt-ctl">
+        <button type="button" class="pt-play">▶ Play</button>
+        <input type="range" min="0" max="1" value="0">
+      </div>
+      <ol class="pt-tl" aria-label="Timeline of places and dates in this file"></ol>
+    </section>
+
+<article class="witness" id="handover-parkes">
       <figure>
+        <button type="button" class="portrait-zoom" aria-label="Enlarge. A real 1893 photograph of Sir Henry Parkes, by Henry Walter Barnett.">
         <img src="assets/portraits/parkes.jpg" alt="A real 1893 photograph of Sir Henry Parkes, by Henry Walter Barnett.">
+        </button>
         <figcaption>Sir Henry Parkes, 1893. Photograph by Henry Walter Barnett. Public domain. Not a picture from the Tenterfield banquet.</figcaption>
       </figure>
       <div>
@@ -108,7 +126,9 @@
 
     <article class="witness" id="witness-barton">
       <figure>
+        <button type="button" class="portrait-zoom" aria-label="Enlarge. A real 1898 photograph of Edmund Barton.">
         <img src="assets/portraits/barton.jpg" alt="A real 1898 photograph of Edmund Barton.">
+        </button>
         <figcaption>Edmund Barton, 1898. National Library of Australia. Public domain.</figcaption>
       </figure>
       <div>
@@ -130,7 +150,9 @@
 
     <article class="witness" id="witness-scott">
       <figure>
+        <button type="button" class="portrait-zoom" aria-label="Enlarge. A real July 1903 photograph of Rose Scott.">
         <img src="assets/portraits/rose-scott.jpg" alt="A real July 1903 photograph of Rose Scott.">
+        </button>
         <figcaption>Rose Scott, July 1903. State Library of New South Wales. Public domain.</figcaption>
       </figure>
       <div>
@@ -152,7 +174,9 @@
 
     <article class="witness" id="witness-tart">
       <figure>
+        <button type="button" class="portrait-zoom" aria-label="Enlarge. A real photograph of Mei Quong Tart, about 1900.">
         <img src="assets/portraits/quong-tart.jpg" alt="A real photograph of Mei Quong Tart, about 1900.">
+        </button>
         <figcaption>Mei Quong Tart, about 1900. National Library of Australia. Public domain.</figcaption>
       </figure>
       <div>
@@ -294,5 +318,7 @@
 </div>
 
 <script src="assets/app.js"></script>
+<script src="assets/place-time.js"></script>
+
 </body>
 </html>
